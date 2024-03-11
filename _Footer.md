@@ -1,0 +1,1 @@
+![](https://allo-kinculture.com/wp-content/uploads/2024/02/Francis-lofran-696x696.jpg)
